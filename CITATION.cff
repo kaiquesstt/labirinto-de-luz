@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Se você usar este jogo, cite-o como indicado abaixo."
+type: software
+title: "Labirinto de Luz: jogo educacional de óptica geométrica"
+version: 1.0.0
+date-released: "2026-12-24"
+license: MIT
+url: "https://kaiquesstt.github.io/labirinto-de-luz/"
+repository-code: "https://github.com/kaiquesstt/labirinto-de-luz"
+authors:
+  - family-names: Santos
+    given-names: Kaique
+    orcid: "https://orcid.org/0009-0002-1347-6131"
+keywords:
+  - ensino de física
+  - óptica geométrica
+  - jogo educacional
+  - ensino médio
