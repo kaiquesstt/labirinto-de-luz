@@ -43,12 +43,16 @@ HTML, CSS e JavaScript em um único arquivo (`index.html`), sem bibliotecas exte
 
 ## Autor
 
-Prof. Me. Kaique Santos
+Prof. Me. Kaique Silva Santos
 ORCID: [0009-0002-1347-6131](https://orcid.org/0009-0002-1347-6131)
+
+## Créditos das ilustrações
+
+As ilustrações do jogo (cenários, personagens, alvos e medalhas) foram geradas por inteligência artificial.
 
 ## Como citar
 
-SANTOS, Kaique. **Labirinto de Luz**: jogo educacional de óptica geométrica. Versão 1.0.0. 2026. Disponível em: https://kaiquesstt.github.io/labirinto-de-luz/.
+SANTOS, Kaique Silva. **Labirinto de Luz**: jogo educacional de óptica geométrica. Versão 1.0.0. 2026. Disponível em: https://kaiquesstt.github.io/labirinto-de-luz/.
 
 ## Licença
 
